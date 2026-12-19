@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Chroma vector store (can be rebuilt)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# RAG db folder
+RAG/db/
+
+.env
+.env.*
+*.pem
+*.db
+extrainfo.txt
+.venv/
+__pycache__/
+.files/
