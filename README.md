@@ -11,6 +11,12 @@ We are creating Rag based agentic chatbot to deploy on aws
 ContextBot is an intelligent AI chatbot that combines Retrieval-Augmented Generation (RAG), semantic search and large language models to answer questions from documents. The application supports text and voice input and is containerized with Docker for AWS deployment.
 
 
+## Live Demo
+
+[Launch ContextBot AI Chatbot](https://hansen-planes-initiated-cleaner.trycloudflare.com)
+
+The live demo is available while the AWS EC2 server and Cloudflare tunnel are running.
+
 
 \## Features
 
