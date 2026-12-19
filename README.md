@@ -188,3 +188,11 @@ Adapted from the original Rag-chatbot-aws project:
 
 https://github.com/saurumane/Rag-chatbot-aws
 
+
+
+\## Application Preview
+
+
+
+!\[ContextBot Interface](image.png)
+
